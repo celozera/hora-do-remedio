@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="claro" data-texto="padrao">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hora do Remédio</title>
+  <meta name="description" content="Remédios e consultas sem depender de ninguém. Estudo de caso de UI/UX.">
+  <meta property="og:title" content="Hora do Remédio">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/docs.css">
+  <style>
+    .caso { max-width: 1120px; margin: 0 auto; padding: 48px 32px 96px; display: grid; gap: 48px; }
+    .caso .abertura { grid-template-columns: 1fr; gap: 32px; padding: 64px 48px; }
+    .caso .abertura p { font: 400 24px/32px var(--hr-font-texto); max-width: 640px; }
+    .ctas { display: flex; flex-wrap: wrap; gap: 16px; }
+    .ctas .hr-btn { --_bg: var(--hr-bg-surface); --_fg: var(--hr-text-brand); --_bg-p: var(--hr-bg-muted); }
+    .ctas .hr-btn--secundario { --_bg: transparent; --_fg: var(--hr-text-on-brand); --_bd: var(--hr-text-on-brand); --_bg-p: transparent; }
+    .ficha { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .ficha div { display: grid; gap: 4px; padding: 24px; border: 1px solid var(--hr-border-default); border-radius: 24px; background: var(--hr-bg-surface); }
+    .ficha span { color: var(--hr-text-secondary); font: 700 14px/20px var(--hr-font-texto); }
+    .ficha b { font: 700 20px/28px var(--hr-font-texto); }
+    @media (max-width: 760px) { .caso { padding: 32px 16px 64px; } .caso .abertura { padding: 40px 24px; } .ficha { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a class="hr-logo" href="index.html">hora do remédio</a>
+  <nav aria-label="Páginas">
+    <a href="index.html" aria-current="page">O projeto</a>
+    <a href="design-system.html">Design system</a>
+    <a href="prototipo.html">Protótipo</a>
+  </nav>
+  <div class="controles-topo">
+    <div class="segmento" role="radiogroup" aria-label="Tema">
+      <button role="radio" data-tema="claro">Claro</button><button role="radio" data-tema="escuro">Escuro</button><button role="radio" data-tema="alto-contraste">Alto contraste</button>
+    </div>
+  </div>
+</header>
+<main class="caso" id="conteudo">
+  <section class="abertura" aria-labelledby="t-caso">
+    <h1 id="t-caso">Remédios e consultas sem depender de ninguém</h1>
+    <p>App para pessoas com 60 anos ou mais, e para quem cuida delas.</p>
+    <div class="ctas"><a class="hr-btn" href="prototipo.html">Abrir o protótipo</a><a class="hr-btn hr-btn--secundario" href="design-system.html">Ver o design system</a></div>
+  </section>
+  <section class="ficha" aria-label="Ficha do projeto">
+    <div><span>Papel</span><b>Pesquisa, UX e UI</b></div>
+    <div><span>Plataforma</span><b>iOS e Android</b></div>
+    <div><span>Design e código</span><b>Marcelo Júnior</b></div>
+  </section>
+</main>
+<footer class="rodape">Hora do Remédio é um app fictício, criado para estudo de portfólio.</footer>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/comum.js"></script>
+<script>HR.iniciar();</script>
+</body>
+</html>

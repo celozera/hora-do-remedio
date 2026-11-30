@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="claro" data-texto="padrao">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hora do Remédio · Design system</title>
+  <meta name="description" content="Design system do Hora do Remédio: três temas, dois tamanhos de texto e componentes com todos os estados.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/docs.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a class="hr-logo" href="index.html">hora do remédio</a>
+  <nav aria-label="Páginas">
+    <a href="index.html">O projeto</a>
+    <a href="design-system.html" aria-current="page">Design system</a>
+    <a href="prototipo.html">Protótipo</a>
+  </nav>
+  <div class="controles-topo">
+    <div class="segmento" role="radiogroup" aria-label="Tema">
+      <button role="radio" data-tema="claro">Claro</button>
+      <button role="radio" data-tema="escuro">Escuro</button>
+      <button role="radio" data-tema="alto-contraste">Alto contraste</button>
+    </div>
+    <div class="segmento" role="radiogroup" aria-label="Tamanho do texto">
+      <button role="radio" data-texto-opcao="padrao">Padrão</button>
+      <button role="radio" data-texto-opcao="ampliado">Ampliado</button>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="indice" aria-label="Seções">
+    <p>Fundamentos</p>
+    <a href="#inicio">Início</a>
+    <a href="#cor">Cor</a>
+    <a href="#tipografia">Tipografia</a>
+    <a href="#espaco">Espaço e forma</a>
+    <a href="#icones">Ícones</a>
+    <p>Componentes</p>
+    <a href="#botao">Botão</a>
+    <a href="#campo">Campo</a>
+    <a href="#avisos">Selo, aviso e toast</a>
+    <a href="#remedio">Cartão de remédio</a>
+    <a href="#consulta">Consulta e horário</a>
+    <a href="#opcoes">Opções</a>
+    <a href="#navegacao">Navegação</a>
+    <p>Padrões</p>
+    <a href="#acessibilidade">Acessibilidade</a>
+  </nav>
+
+  <main id="conteudo">
+    <section class="secao" id="inicio" aria-labelledby="t-inicio">
+      <div class="abertura">
+        <h1 id="t-inicio">Design system</h1>
+        <div class="numeros">
+          <div><b>3</b><span>temas</span></div>
+          <div><b>3</b><span>tamanhos de texto</span></div>
+          <div><b>56 px</b><span>alvo de toque</span></div>
+          <div><b>17</b><span>componentes</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="cor" aria-labelledby="t-cor">
+      <header><h2 id="t-cor">Cor</h2></header>
+      <div class="dupla">
+        <div class="cor-grande" style="background:var(--hr-marca-amora);color:#fff"><b>Amora</b><span>#6B2A5F · ação e marca</span></div>
+        <div class="cor-grande" style="background:var(--hr-marca-gema);color:var(--hr-neutro-tinta)"><b>Gema</b><span>#F2B23A · destaque raro</span></div>
+      </div>
+      <div class="amostras" id="amostras"></div>
+      <div class="temas" id="temas"></div>
+    </section>
+
+    <section class="secao" id="tipografia" aria-labelledby="t-tipo">
+      <header><h2 id="t-tipo">Tipografia</h2><p>Fraunces nos títulos, Atkinson Hyperlegible Next no texto.</p></header>
+      <div class="palco" id="tipos"></div>
+    </section>
+
+    <section class="secao" id="espaco" aria-labelledby="t-espaco">
+      <header><h2 id="t-espaco">Espaço e forma</h2></header>
+      <div class="grade grade-2">
+        <div class="palco"><h3>Espaço</h3><div class="regua" id="regua"></div></div>
+        <div class="palco"><h3>Raio</h3><div class="raios" id="raios"></div></div>
+      </div>
+    </section>
+
+    <section class="secao" id="icones" aria-labelledby="t-icones">
+      <header><h2 id="t-icones">Ícones</h2></header>
+      <div class="palco"><div class="icones" id="lista-icones"></div></div>
+    </section>
+
+    <section class="secao" id="botao" aria-labelledby="t-botao">
+      <header><h2 id="t-botao">Botão</h2></header>
+      <div class="palco"><div class="matriz matriz--botoes" id="matriz-botoes"></div></div>
+      <div class="palco palco--canvas">
+        <div class="linha-demo">
+          <button class="hr-btn" data-carrega><span>Já tomei</span></button>
+          <button class="hr-btn hr-btn--secundario"><i data-icon="local"></i><span>Ver como chegar</span></button>
+          <button class="hr-btn hr-btn--texto">Adiar 15 min</button>
+          <button class="hr-btn hr-btn--perigo">Cancelar consulta</button>
+          <button class="hr-btn" disabled>Indisponível</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="campo" aria-labelledby="t-campo">
+      <header><h2 id="t-campo">Campo</h2></header>
+      <div class="palco"><div class="grade grade-3" id="campos"></div></div>
+      <div class="palco palco--canvas">
+        <div class="hr-campo" id="campo-tel" style="max-width:420px">
+          <label class="hr-campo__rotulo" for="tel">Celular da Carla</label>
+          <div class="hr-campo__caixa"><input class="hr-campo__input" id="tel" inputmode="numeric" autocomplete="off" placeholder="(11) 98765-4321" aria-describedby="tel-ajuda"></div>
+          <span class="hr-campo__ajuda" id="tel-ajuda">Com DDD.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="avisos" aria-labelledby="t-avisos">
+      <header><h2 id="t-avisos">Selo, aviso e toast</h2></header>
+      <div class="palco">
+        <div class="linha-demo">
+          <span class="hr-selo hr-selo--sucesso"><i data-icon="check" data-size="20"></i>Tomado às 08:05</span>
+          <span class="hr-selo hr-selo--aviso"><i data-icon="relógio" data-size="20"></i>Daqui a 15 min</span>
+          <span class="hr-selo hr-selo--erro"><i data-icon="alerta" data-size="20"></i>Atrasado</span>
+          <span class="hr-selo hr-selo--info"><i data-icon="info" data-size="20"></i>Nova receita</span>
+          <span class="hr-selo hr-selo--neutro"><i data-icon="pular" data-size="20"></i>Pulado</span>
+        </div>
+        <div class="grade grade-2">
+          <div class="hr-aviso hr-aviso--sucesso" role="status"><i data-icon="sucesso"></i><div><b class="hr-aviso__titulo">Carla foi avisada</b><span class="hr-aviso__texto">Ela vai receber a data da consulta.</span></div></div>
+          <div class="hr-aviso hr-aviso--erro" role="alert"><i data-icon="sem-internet"></i><div><b class="hr-aviso__titulo">Sem internet</b><span class="hr-aviso__texto">Os lembretes continuam tocando.</span></div></div>
+        </div>
+        <div class="linha-demo"><button class="hr-btn hr-btn--secundario" id="demo-toast">Mostrar toast</button></div>
+      </div>
+    </section>
+
+    <section class="secao" id="remedio" aria-labelledby="t-remedio">
+      <header><h2 id="t-remedio">Cartão de remédio</h2></header>
+      <div class="grade grade-2" id="remedios"></div>
+    </section>
+
+    <section class="secao" id="consulta" aria-labelledby="t-consulta">
+      <header><h2 id="t-consulta">Consulta e horário</h2></header>
+      <div class="grade grade-2">
+        <div class="hr-consulta">
+          <div class="hr-linha"><span class="hr-data"><b>QUI</b><span>23</span></span><span class="hr-grupo"><span class="t-corpo-g-forte">Cardiologia</span><span class="t-corpo-p hr-sec">Dra. Helena Prado · 9h30</span></span></div>
+          <span class="hr-consulta__local"><i data-icon="local" data-size="20"></i>Clínica Bem Viver · Rua Tupi, 120</span>
+        </div>
+        <div class="palco">
+          <span class="rotulo">Quinta-feira, 23 de outubro</span>
+          <div class="grade grade-3" role="group" aria-label="Horários" id="horarios"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="opcoes" aria-labelledby="t-opcoes">
+      <header><h2 id="t-opcoes">Opções</h2></header>
+      <div class="grade grade-2">
+        <div class="grade" role="radiogroup" aria-label="Especialidade" id="opcoes-lista"></div>
+        <div class="palco">
+          <span class="rotulo">Tamanho do texto</span>
+          <div class="grade grade-3" role="radiogroup" aria-label="Tamanho do texto">
+            <button class="hr-tamanho" role="radio" data-tam="padrao"><b style="font-size:20px">Aa</b><span>Padrão</span></button>
+            <button class="hr-tamanho" role="radio" data-tam="ampliado"><b style="font-size:28px">Aa</b><span>Grande</span></button>
+            <button class="hr-tamanho" role="radio" data-tam="ampliado-mais"><b style="font-size:36px">Aa</b><span>Muito grande</span></button>
+          </div>
+          <div class="hr-linha"><span class="t-corpo-g-forte" style="flex:1">Avisar a Carla</span><button class="hr-switch" role="switch" aria-checked="true" aria-label="Avisar a Carla" data-switch></button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="navegacao" aria-labelledby="t-nav">
+      <header><h2 id="t-nav">Navegação</h2></header>
+      <div class="palco palco--canvas">
+        <div class="mini">
+          <div class="hr-statusbar"><span>9:41</span><span><i style="width:18px"></i><i style="width:16px"></i><i style="width:26px"></i></span></div>
+          <div class="hr-header"><span class="hr-grupo"><span class="t-corpo-p hr-sec">Terça, 14 de outubro</span><span class="t-h1">Bom dia, Lúcia</span></span><button class="hr-icon-btn" aria-label="Tamanho do texto">T</button></div>
+          <div class="hr-header hr-header--voltar"><button class="hr-link"><i data-icon="voltar"></i>Voltar</button><span class="t-corpo-forte">Marcar consulta</span></div>
+          <div style="padding:8px 24px 24px" class="hr-passos"><span class="t-legenda-forte hr-sec">Passo 2 de 3</span><span class="hr-passos__barras"><i class="is-on"></i><i class="is-on"></i><i></i></span></div>
+          <nav class="hr-tabbar" aria-label="Exemplo" id="tabbar"></nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="acessibilidade" aria-labelledby="t-a11y">
+      <header><h2 id="t-a11y">Acessibilidade</h2></header>
+      <div class="regras">
+        <div class="regra"><b>Contraste</b><span>Texto acima de 6:1 no claro e de 15:1 no alto contraste.</span><small>WCAG 2.2 · 1.4.3</small></div>
+        <div class="regra"><b>Foco</b><span>Anel de 3 px com folga de 2 px.</span><small>WCAG 2.2 · 2.4.7</small></div>
+        <div class="regra"><b>Alvo de toque</b><span>56 × 56 px.</span><small>WCAG 2.2 · 2.5.8 e 2.5.5</small></div>
+        <div class="regra"><b>Cor não basta</b><span>Estado sempre com ícone e texto.</span><small>WCAG 2.2 · 1.4.1</small></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer class="rodape">Hora do Remédio é um app fictício, criado para estudo de portfólio.</footer>
+<div class="toast-global" id="toasts" aria-live="polite"></div>
+
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/comum.js"></script>
+<script src="assets/js/ds.js"></script>
+</body>
+</html>

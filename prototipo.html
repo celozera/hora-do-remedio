@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="claro" data-texto="padrao">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hora do Remédio · Protótipo</title>
+  <meta name="description" content="Protótipo navegável do Hora do Remédio.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/proto.css">
+</head>
+<body>
+<a class="pular" href="#aparelho">Pular para o protótipo</a>
+<div class="palco-proto">
+  <section class="lado lado--esq" aria-labelledby="t-proto">
+    <a class="hr-logo" href="index.html">hora do remédio</a>
+    <h1 id="t-proto">Protótipo navegável</h1>
+    <p><a href="design-system.html">Design system</a> · <a href="index.html">Projeto</a></p>
+  </section>
+
+  <div class="moldura">
+    <div class="aparelho" id="aparelho" role="region" aria-label="Celular com o app Hora do Remédio">
+      <div id="telas"></div>
+      <div class="hr-toast-area" id="toasts" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <aside class="lado lado--dir" aria-label="Roteiro e controles">
+    <ol class="roteiro" id="roteiro"></ol>
+    <div class="controles">
+      <span class="rotulo" id="r-tema">Tema</span>
+      <div class="segmento" role="radiogroup" aria-labelledby="r-tema">
+        <button role="radio" data-tema="claro">Claro</button><button role="radio" data-tema="escuro">Escuro</button><button role="radio" data-tema="alto-contraste">Contraste</button>
+      </div>
+      <span class="rotulo" id="r-texto">Texto</span>
+      <div class="segmento" role="radiogroup" aria-labelledby="r-texto">
+        <button role="radio" data-texto-opcao="padrao">Padrão</button><button role="radio" data-texto-opcao="ampliado">Ampliado</button>
+      </div>
+      <button class="hr-btn hr-btn--secundario" id="recomecar" type="button">Recomeçar</button>
+    </div>
+  </aside>
+</div>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/comum.js"></script>
+<script src="assets/js/proto.js"></script>
+</body>
+</html>
