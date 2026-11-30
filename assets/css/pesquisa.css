@@ -1,0 +1,113 @@
+/* Hora do Remédio — página da pesquisa simulada */
+.pesq { --g-foco: var(--hr-bg-brand); --g-contexto: var(--hr-border-strong); --g-trilho: var(--hr-bg-muted);
+  max-width: 1120px; margin: 0 auto; padding: 48px 32px 96px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 96px; }
+.pesq .abertura { grid-template-columns: 1.3fr 1fr; }
+.pesq .abertura h1 { font-size: 64px; line-height: 68px; }
+.pesq .abertura p { margin-top: 16px; font: 400 20px/28px var(--hr-font-texto); max-width: 520px; }
+.pesq .secao > header h2 { font-size: 32px; line-height: 40px; }
+.nota { color: var(--hr-text-secondary); font: 400 16px/24px var(--hr-font-texto); }
+
+/* Cartão de gráfico */
+.grafico { display: grid; gap: 24px; padding: 32px; border: 1px solid var(--hr-border-default); border-radius: 32px; background: var(--hr-bg-surface); min-width: 0; }
+.grafico h3 { font: 700 20px/28px var(--hr-font-texto); }
+.grafico h3 small { display: block; color: var(--hr-text-secondary); font: 400 16px/24px var(--hr-font-texto); }
+.rolagem { overflow-x: auto; scrollbar-width: thin; }
+
+/* Barras horizontais */
+.barras { display: grid; grid-template-columns: minmax(160px, 240px) minmax(0, 1fr) 112px; gap: 8px 16px; align-items: center; }
+.barras dt { font: 400 16px/24px var(--hr-font-texto); }
+.barras dd { margin: 0; display: contents; }
+.trilho { position: relative; height: 24px; border-radius: 4px; background: var(--g-trilho); }
+.trilho i { position: absolute; inset: 0 auto 0 0; width: var(--v); border-radius: 4px; background: var(--g-foco); }
+.trilho--fino { height: 16px; }
+.valor { color: var(--hr-text-primary); font: 700 16px/24px var(--hr-font-texto); font-variant-numeric: tabular-nums; }
+.valor span { color: var(--hr-text-secondary); font-weight: 400; }
+
+/* Matriz pessoas × dores */
+.matriz-dores { width: 100%; min-width: 760px; border-collapse: collapse; font: 400 16px/24px var(--hr-font-texto); }
+.matriz-dores th, .matriz-dores td { padding: 8px; text-align: center; }
+.matriz-dores thead th { color: var(--hr-text-secondary); font-weight: 700; font-size: 14px; line-height: 20px; vertical-align: bottom; }
+.matriz-dores thead th small { display: block; font-weight: 400; }
+.matriz-dores tbody th { text-align: left; font-weight: 400; white-space: nowrap; }
+.matriz-dores tbody tr + tr { border-top: 1px solid var(--hr-border-default); }
+.matriz-dores .sep { border-left: 2px solid var(--hr-border-default); }
+.ponto { display: inline-block; width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--g-contexto); vertical-align: middle; }
+.ponto.sim { border-color: var(--g-foco); background: var(--g-foco); }
+.matriz-dores .total { width: 200px; }
+.matriz-dores .total div { display: grid; grid-template-columns: 1fr 48px; gap: 12px; align-items: center; }
+.legenda { display: flex; flex-wrap: wrap; gap: 8px 24px; color: var(--hr-text-secondary); font: 400 16px/24px var(--hr-font-texto); }
+.legenda span { display: inline-flex; align-items: center; gap: 8px; }
+.amostra-cor { width: 16px; height: 16px; border-radius: 4px; background: var(--c); }
+
+/* Questionário */
+.perguntas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.perguntas .barras { grid-template-columns: minmax(120px, 1fr) minmax(0, 1.2fr) 96px; }
+
+/* Jornada */
+.jornada { min-width: 640px; display: grid; grid-template-columns: 112px minmax(0, 1fr); }
+.niveis { display: grid; grid-template-rows: repeat(4, 64px); color: var(--hr-text-secondary); font: 400 14px/20px var(--hr-font-texto); }
+.niveis span { align-self: center; }
+.plano { position: relative; height: 256px; background: repeating-linear-gradient(to bottom, transparent 0 31px, var(--hr-border-default) 31px 33px, transparent 33px 64px); }
+.plano svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.plano polyline { fill: none; stroke: var(--g-foco); stroke-width: 2; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.marco { position: absolute; width: 24px; height: 24px; margin: -12px 0 0 -12px; padding: 0; border: 3px solid var(--hr-bg-surface); border-radius: 50%; background: var(--g-foco); cursor: help; }
+.marco.baixo { background: var(--hr-status-danger-solid); }
+.passos-j { grid-column: 2; display: grid; list-style: none; padding: 0; grid-template-columns: repeat(5, 1fr); margin-top: 16px; text-align: center; font: 400 14px/20px var(--hr-font-texto); }
+.passos-j b { display: block; color: var(--hr-text-primary); font: 700 16px/24px var(--hr-font-texto); }
+.passos-j span { color: var(--hr-text-secondary); padding: 0 4px; }
+
+/* Teste */
+.tarefas { display: grid; gap: 24px; }
+.tarefa { display: grid; gap: 8px; }
+.tarefa > b { font: 700 16px/24px var(--hr-font-texto); }
+.tarefa .barras { grid-template-columns: 96px minmax(0, 1fr) 56px; }
+.tarefa .barras dt { color: var(--hr-text-secondary); font-size: 14px; }
+.tarefa .trilho.ctx i { background: var(--g-contexto); }
+.sus { display: grid; gap: 8px; }
+.escala { position: relative; height: 120px; }
+.escala .linha { position: absolute; left: 0; right: 0; top: 64px; height: 8px; border-radius: 4px; background: var(--g-trilho); }
+.escala .ref { position: absolute; top: 52px; height: 32px; border-left: 2px dashed var(--hr-text-secondary); }
+.escala .ref span { position: absolute; top: 36px; left: -40px; width: 80px; text-align: center; color: var(--hr-text-secondary); font: 400 14px/20px var(--hr-font-texto); }
+.escala .nota-sus { position: absolute; top: 0; width: 0; height: 100%; }
+.escala .nota-sus em { position: absolute; top: 24px; left: 0; transform: translateX(-50%); white-space: nowrap; font: 700 16px/24px var(--hr-font-texto); font-style: normal; }
+.escala .nota-sus i { position: absolute; top: 56px; left: -12px; width: 24px; height: 24px; border: 3px solid var(--hr-bg-surface); border-radius: 50%; background: var(--g-foco); box-sizing: border-box; }
+.escala .nota-sus.ctx i { background: var(--g-contexto); }
+.extremos { display: flex; justify-content: space-between; color: var(--hr-text-secondary); font: 400 14px/20px var(--hr-font-texto); }
+
+/* Do dado à decisão */
+.decisoes { width: 100%; border-collapse: collapse; font: 400 16px/24px var(--hr-font-texto); }
+.decisoes th { padding: 0 16px 12px 0; color: var(--hr-text-secondary); font: 700 14px/20px var(--hr-font-texto); text-align: left; }
+.decisoes td { padding: 16px 16px 16px 0; border-top: 1px solid var(--hr-border-default); vertical-align: top; }
+.decisoes td:first-child { font-family: var(--hr-font-titulo); font-weight: 600; }
+.decisoes td:first-child small { display: block; color: var(--hr-text-secondary); font: 400 14px/20px var(--hr-font-texto); }
+.decisoes td:last-child { color: var(--hr-text-brand); font-weight: 700; }
+
+/* Tabela dos dados */
+details.dados summary { width: fit-content; cursor: pointer; color: var(--hr-text-brand); font: 700 16px/24px var(--hr-font-texto); border-radius: 8px; }
+details.dados summary:focus-visible { outline: 3px solid var(--hr-border-focus); outline-offset: 2px; }
+details.dados table { margin-top: 16px; border-collapse: collapse; font: 400 14px/20px var(--hr-font-texto); }
+details.dados th, details.dados td { padding: 8px 16px 8px 0; text-align: left; border-bottom: 1px solid var(--hr-border-default); }
+
+/* Dica ao passar o mouse ou focar */
+[data-dica] { cursor: help; }
+.dica { position: fixed; z-index: 70; max-width: 280px; padding: 12px 16px; border-radius: 16px; background: var(--hr-bg-inverse); color: var(--hr-text-inverse); font: 400 14px/20px var(--hr-font-texto); box-shadow: var(--hr-sombra); pointer-events: none; opacity: 0; transition: opacity 120ms; }
+.dica.on { opacity: 1; }
+.dica b { display: block; font-weight: 700; }
+
+@media (max-width: 1080px) {
+  .pesq { padding: 32px 16px 64px; gap: 64px; }
+  .pesq .abertura { grid-template-columns: 1fr; }
+  .pesq .abertura h1 { font-size: 44px; line-height: 48px; }
+  .perguntas { grid-template-columns: minmax(0, 1fr); }
+  .grafico { padding: 24px 16px; border-radius: 24px; }
+}
+@media (max-width: 640px) {
+  .barras, .perguntas .barras { grid-template-columns: minmax(0, 1fr) 88px; }
+  .barras dt { grid-column: 1 / -1; }
+  .tarefa .barras { grid-template-columns: minmax(0, 1fr) 56px; }
+  .decisoes thead { display: none; }
+  .decisoes tr { display: grid; gap: 4px; padding: 16px 0; border-top: 1px solid var(--hr-border-default); }
+  .decisoes td { padding: 0; border: 0; }
+}
+
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
