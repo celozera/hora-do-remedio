@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="claro" data-texto="padrao">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pesquisa · Hora do Remédio</title>
+  <meta name="description" content="Pesquisa simulada do Hora do Remédio: entrevistas, questionário, jornada e teste de usabilidade.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/docs.css">
+  <link rel="stylesheet" href="assets/css/pesquisa.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a class="hr-logo" href="index.html">hora do remédio</a>
+  <nav aria-label="Páginas">
+    <a href="index.html">O projeto</a>
+    <a href="pesquisa.html" aria-current="page">Pesquisa</a>
+    <a href="design-system.html">Design system</a>
+    <a href="prototipo.html">Protótipo</a>
+  </nav>
+  <div class="controles-topo">
+    <div class="segmento" role="radiogroup" aria-label="Tema">
+      <button role="radio" data-tema="claro">Claro</button><button role="radio" data-tema="escuro">Escuro</button><button role="radio" data-tema="alto-contraste">Alto contraste</button>
+    </div>
+  </div>
+</header>
+
+<main class="pesq" id="conteudo">
+  <section class="abertura" aria-labelledby="t-pesq">
+    <div>
+      <h1 id="t-pesq">Pesquisa simulada</h1>
+      <p>Dados fictícios, criados para estudo de portfólio.</p>
+    </div>
+    <div class="numeros">
+      <div><b>8</b><span>entrevistas</span></div>
+      <div><b>3</b><span>visitas em casa</span></div>
+      <div><b>4</b><span>apps analisados</span></div>
+      <div><b>46</b><span>respostas de cuidadores</span></div>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-dores">
+    <header>
+      <h2 id="t-dores">Dores por entrevista</h2>
+      <p>5 pessoas de 62 a 81 anos (P) e 3 filhas e filhos que cuidam (C).</p>
+    </header>
+    <div class="grafico">
+      <div class="legenda"><span><i class="ponto sim" aria-hidden="true"></i>citou</span><span><i class="ponto" aria-hidden="true"></i>não citou</span></div>
+      <div id="matriz"></div>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-quest">
+    <header>
+      <h2 id="t-quest">Questionário com cuidadores</h2>
+      <p>46 respostas, online.</p>
+    </header>
+    <div class="perguntas" id="questionario"></div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-jorn">
+    <header>
+      <h2 id="t-jorn">Jornada da Lúcia</h2>
+      <p>Uma semana com consulta marcada, antes do app.</p>
+    </header>
+    <div class="grafico" id="jornada"></div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-teste">
+    <header>
+      <h2 id="t-teste">Teste de usabilidade</h2>
+      <p>Duas rodadas, 5 pessoas de 63 a 79 anos em cada.</p>
+    </header>
+    <div class="grafico">
+      <h3>Tarefas concluídas sem ajuda</h3>
+      <div class="legenda"><span><i class="amostra-cor" style="--c: var(--hr-border-strong)" aria-hidden="true"></i>1ª rodada · wireframes</span><span><i class="amostra-cor" style="--c: var(--hr-bg-brand)" aria-hidden="true"></i>2ª rodada · alta fidelidade</span></div>
+      <div class="tarefas" id="tarefas"></div>
+    </div>
+    <div class="grafico sus">
+      <h3>Nota SUS<small>De 0 a 100. Acima de 80 é excelente.</small></h3>
+      <div id="sus"></div>
+    </div>
+    <p class="nota">Com 5 pessoas por rodada, porcentagem indica tendência, não estatística.</p>
+  </section>
+
+  <section class="secao" aria-labelledby="t-dec">
+    <header>
+      <h2 id="t-dec">Do dado à decisão</h2>
+    </header>
+    <div class="grafico rolagem"><table class="decisoes" id="decisoes"></table></div>
+  </section>
+</main>
+<footer class="rodape">Hora do Remédio é um app fictício, criado para estudo de portfólio.</footer>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/comum.js"></script>
+<script src="assets/js/pesquisa.js"></script>
+<script>HR.iniciar();</script>
+</body>
+</html>
